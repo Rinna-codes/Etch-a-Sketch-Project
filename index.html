@@ -12,20 +12,21 @@
 <body>
     <!-- For the Top Bar of the web page -->
     <div id="app">
-        <div class="topbar">
+        <header class="topbar">
             <h1 id="logo-title">Etch*Sketch</h1>
+
             <div class="stats">
-                <div class="stats-grid">grid:</div>
-                <div class="stat-mode">mode:</div>
-                <div class="stat-cells">cells painted:</div>
+                <div>grid: <span id="stat-grid"></span></div>
+                <div>mode: <span id="stat-mode"></span></div>
+                <div>cells printed: <span id="stat-cells">0</span></div>
             </div>
-            <div class="toggle">
-                <label class="switch">
-                    <input type="checkbox">
-                    <span class="day-light"></span>
-                </label>
-            </div>
-        </div>
+
+            <label class="toggle-switch">
+                <input type="checkbox" id="theme-toggle" aria-label="Dark mode" checked>
+                <span class="day-light"></span>
+            </label>
+            
+        </header>
 
     <!-- Main selection of app -->
         <div id="main">
@@ -81,6 +82,6 @@
         </div>
     </div>
 
-    <!-- <script src="./scripts/app.js"></script> -->
+    <script src="./scripts/app.js"></script>
 </body>
 </html>
